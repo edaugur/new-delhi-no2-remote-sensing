@@ -32,7 +32,13 @@ Completed the course **Introduction to Geospatial Data Analysis with ChatGPT and
 
 ## Project Files
 - `new_delhi_no2.js` – Google Earth Engine analysis script.
-- Screenshots – Visual documentation of the analysis.
+## Screenshots
+
+![New Delhi NO2 Analysis](1.png)
+
+![NO2 Analysis](2.PNG)
+
+![New Delhi NO2 Map](New%20Delhi%20harita.PNG)
 
 ## Author
 Eda Ugur
